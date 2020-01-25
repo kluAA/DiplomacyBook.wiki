@@ -16,6 +16,7 @@ Name | Type | Details
 * has many `posts`
 * has many `friends` 
 * has many `shared_friends` (friends of friends)
+* has many `liked_posts` and `liked_comments`
 
 ## Posts
 
@@ -48,6 +49,9 @@ Col | Type | Details
 **user_id** | integer | foreign, not null, indexed
 **post_id** | integer | foreign, indexed
 **comment_id** | integer | foreign, indexed
+
+* belongs to a `user`
+* belongs to a `post` or a `comment` (exclusive)
 
 ## Friendships
 Col | Type | Details
