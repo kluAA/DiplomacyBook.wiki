@@ -2,7 +2,7 @@
 
 ## Users
 
-Col | Type | Details
+Name | Type | Details
 --- | --- | ---
 **id** | integer | primary
 **email** | string | not null, unique, indexed
@@ -10,9 +10,12 @@ Col | Type | Details
 **last_name** | string | not null
 **password_digest** | string | not null
 **session_token** | string | not null, unique
-**mobile_number** | integer | optional, unique
 **birthday** | datetime | not null
 **gender** | string | not null
+
+* has many `posts`
+* has many `friends` 
+* has many `shared_friends` (friends of friends)
 
 ## Posts
 
@@ -20,7 +23,12 @@ Col | Type | Details
 --- | --- | ---
 **id** | integer | primary
 **body** | text | not null
+**privacy** | text | not null, default: public
 **user_id** |integer| foreign, not null, indexed
+
+* `belongs to a `user`
+* has many `comments`
+
 
 ## Comments
 Col | Type | Details
@@ -30,10 +38,22 @@ Col | Type | Details
 **post_id** | integer | foreign, not null, indexed
 **user_id** | integer | foreign, not null, indexed
 
+* belongs to `post` and a `user`
+
+
 ## Likes
 Col | Type | Details
 --- | --- | ---
 **id** | integer | primary
-**user_id** | integer | foreign
-**post_id** | integer | indexed
-**comment_id | integer | indexed
+**user_id** | integer | foreign, not null, indexed
+**post_id** | integer | foreign, indexed
+**comment_id** | integer | foreign, indexed
+
+## Friendships
+Col | Type | Details
+--- | --- | ---
+**id** | integer | 
+**user_id | integer | foreign, not null, indexed, unique constraint
+** friend_id | integer | foreign, not null, indexed, unique constraint
+
+* joins table for friendships
