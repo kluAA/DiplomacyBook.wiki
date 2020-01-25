@@ -61,3 +61,8 @@ Col | Type | Details
 **friend_id** | integer | foreign, not null, indexed, unique constraint
 
 * joins table for friendships
+
+# Bonuses
+* Pictures
+* Messages
+* Notifications
