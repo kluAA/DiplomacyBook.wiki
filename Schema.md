@@ -66,3 +66,4 @@ Col | Type | Details
 * Pictures
 * Messages
 * Notifications
+* Events
