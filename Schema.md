@@ -62,7 +62,7 @@ Col | Type | Details
 
 * joins table for friendships
 
-# Bonuses
+## Bonuses To Be Implemented Later
 * Pictures
 * Messages
 * Notifications
