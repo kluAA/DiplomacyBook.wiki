@@ -53,7 +53,7 @@ Col | Type | Details
 Col | Type | Details
 --- | --- | ---
 **id** | integer | 
-**user_id | integer | foreign, not null, indexed, unique constraint
-** friend_id | integer | foreign, not null, indexed, unique constraint
+**user_id** | integer | foreign, not null, indexed, unique constraint
+** friend_id** | integer | foreign, not null, indexed, unique constraint
 
 * joins table for friendships
