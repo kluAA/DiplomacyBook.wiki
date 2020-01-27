@@ -10,8 +10,12 @@
 
 ### Session
 
-* POST /api/session log in user
-* DELETE /api/session log out user
+`* POST /api/session` log in user
+`* DELETE /api/session` log out user
 
 ### Posts
+`* GET /api/posts` returns all posts
+`* GET /api/:user_id/post` returns posts made by user
 
+### Comments
+* GET /api/
