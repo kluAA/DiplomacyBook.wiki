@@ -14,3 +14,11 @@
 
 * `/signup`
    - `SignupForm`
+* `/profile/:user_id
+   - `Intro/Photos/Friends (Sidebar) and Timeline`
+
+* `/profile/:user_id/about 
+   - `About`
+
+* `/profile/:user_id/friends
+   - `Friends`
