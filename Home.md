@@ -1,4 +1,4 @@
-[Live Demo](https://diplomacybook.herokuapp.com/)
+**[Live Demo](https://diplomacybook.herokuapp.com/)**
 
 [Schema](https://github.com/kluAA/FB-Clone/wiki/Schema) \
 [Backend Routes](https://github.com/kluAA/FB-Clone/wiki/Backend-Routes) \
